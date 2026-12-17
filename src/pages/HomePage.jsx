@@ -4,14 +4,22 @@ import meetupImg from '/img/meetup/3.jpg';
 function HomePage() {
   const meetups = [
     {
-      id: 5,
-      date: 'Q4 2026',
-      title: 'InfraDev Meetup #5',
-      subtitle: 'Следующий митап — дата будет объявлена',
-      description: 'Готовим следующий митап по инфраструктурной разработке. 1–2 раза в полгода.',
+      id: 6,
+      date: 'Q1 2027',
+      title: 'InfraDev Meetup #6',
+      subtitle: 'Принимаем заявки на доклады',
+      description: 'Расскажите, как вы разрабатываете и эксплуатируете инфраструктурные платформы. Точную дату и программу объявим в Telegram.',
       speakers: ['📅 Следите за анонсами'],
-      image: meetupImg,
       upcoming: true,
+    },
+    {
+      id: 5,
+      date: '16 декабря 2026',
+      title: 'Human Intelligence Powered',
+      subtitle: 'InfraDev Meetup #5',
+      description: 'Как перенести виртуальную машину без потери пакетов, автоматизировать подготовку серверов в ЦОД и запустить облако на собственной инфраструктуре.',
+      speakers: ['Роман Небалуев', 'Антон Бушный', 'Иван Калинин'],
+      image: '/img/meetup/5.png',
     },
     {
       id: 4,
